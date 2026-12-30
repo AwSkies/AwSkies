@@ -14,7 +14,7 @@ Here's my [**Full CV**](./CV-AkashShah.pdf) for more information.
 
 - **Research:** Diffusive nuclear burning in neutron stars
 - **Research:** Looking for dark matter in the gamma-ray sky
-- **Research:** Black hole coronae
+- **Research:** Black hole X-ray coronae
 - **Design team:** [McGill Rocket Team](https://www.mcgillrocketteam.com/) embedded programmer
 - **Sports team:** [McGill Sailing Team](https://www.mcgillsailing.com) crew
 - **Intership:** Software developer at [Boardwalktech](https://www.boardwalktech.com/)
