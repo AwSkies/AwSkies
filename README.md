@@ -12,9 +12,9 @@ Hi! I'm a physics and computer science student from the Boston area, and I'm cur
 
 Here's my [**Full CV**](./CV-AkashShah.pdf) for more information.
 
-- **Research:** Diffusive nuclear burning in neutron stars research
+- **Research:** Diffusive nuclear burning in neutron stars
 - **Research:** Looking for dark matter in the gamma-ray sky
-- **Research:** Black hole coronas
+- **Research:** Black hole coronae
 - **Design team:** [McGill Rocket Team](https://www.mcgillrocketteam.com/) embedded programmer
 - **Sports team:** [McGill Sailing Team](https://www.mcgillsailing.com) crew
 - **Intership:** Software developer at [Boardwalktech](https://www.boardwalktech.com/)
