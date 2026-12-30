@@ -6,7 +6,7 @@ Hi! I'm a physics and computer science student from the Boston area, and I'm cur
 
 - ⚡ Fun fact: *I know how to program Texas Instruments calculators*
 
-> ![AwSkies's Stats](https://github-readme-stats.vercel.app/api?username=AwSkies&theme=prussian&show_icons=true&hide_border=true&count_private=true)
+<!-- > ![AwSkies's Stats](https://github-readme-stats.vercel.app/api?username=AwSkies&theme=prussian&show_icons=true&hide_border=true&count_private=true) -->
 
 ## Experience
 
@@ -50,13 +50,15 @@ Here's my [**Full CV**](./CV-AkashShah.pdf) for more information.
   - React framework
 - HTML/CSS
 
-> ![AwSkies's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AwSkies&theme=prussian&show_icons=true&hide_border=true&layout=compact)
+<!-- > ![AwSkies's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AwSkies&theme=prussian&show_icons=true&hide_border=true&layout=compact)
 >
-> (The widget probably says C# is my top language simply because Unity modules I've added to my projects are so huge.)
+> (The widget probably says C# is my top language simply because Unity modules I've added to my projects are so huge.) -->
 
 ## Software
 
 - Git!!!
+- SLURM
+- XSPEC
 - Unity3D
 - SOLIDWORKS
 - GIMP 2
